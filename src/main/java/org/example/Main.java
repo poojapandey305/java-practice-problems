@@ -5,14 +5,11 @@ public class Main {
     public static void main(String[] args) {
 
 
-
-                System.out.println(PracticeProblems.sleepIn(false, false));
-                System.out.println(PracticeProblems.monkeyTrouble(true, true));
-                System.out.println(PracticeProblems.sumDouble(2, 2));
-                System.out.println(PracticeProblems.diff21(19));
-                System.out.println(PracticeProblems.nearHundred(93));
-                System.out.println(PracticeProblems.parrotTrouble(true, 6));
-
+//sleepIn practice tests
+        System.out.println(PracticeProblems.sleepIn(false, false));
+        System.out.println(PracticeProblems.sleepIn(true, true));
+        System.out.println(PracticeProblems.sleepIn(false, true));
+        System.out.println(PracticeProblems.sleepIn(true, false));
 
 
 
